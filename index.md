@@ -1,8 +1,6 @@
 ---
 ---
 
-🚧🚧🚧
-
 [LinkedIn profile](https://linkedin.com/in/marciw)
 
 [GitHub profile](https://github.com/marciw)
